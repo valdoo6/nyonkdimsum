@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NYONK DIMSUM menyediakan dimsum mentai hangat dengan sistem pre-order, pilihan paket personal, sharing, hingga catering untuk acara." />
+  <title>NYONK DIMSUM</title>
+  <link rel="icon" type="image/png" href="assets/favicon-64.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="image" href="assets/logo-dimsum-360.webp" imagesrcset="assets/logo-dimsum-360.webp 360w, assets/logo-dimsum.webp 720w" imagesizes="(max-width: 640px) 65vw, 520px" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="brand">
+      <img src="assets/logo-dimsum-360.webp" alt="Logo NYONK DIMSUM" width="360" height="360" decoding="async" />
+      <span>NYONK DIMSUM</span>
+    </div>
+
+    <nav id="nav-menu">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#catering">Catering</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="tagline">Dimsum Mentai & Original</p>
+
+        <h1>
+          Dimsum hangat&nbsp;&amp;<br />
+          <span>saus mentai<br/>lumer.</span>
+        </h1>
+
+        <p class="desc">
+          Cemilan premium dengan rasa gurih, creamy, dan cocok buat makan
+          bareng teman atau keluarga.
+        </p>
+
+        <p class="preorder-badge">
+          <i class="fa-regular fa-clock"></i>
+          Sistem pre-order 
+        </p>
+
+        <div class="hero-actions">
+          <a href="#menu" class="btn primary" data-scroll-target="menu">Lihat Menu</a>
+          <a
+            href="https://wa.me/6289689231167?text=Halo%20Kak%2C%20saya%20mau%20order%20NYONK%20DIMSUM.%0A%0AMenu%20yang%20mau%20dipesan%3A%0AJumlah%3A%0ANama%3A%0AAlamat%20%2F%20area%3A%0AJadwal%20ambil%20%2F%20kirim%3A"
+            target="_blank"
+            class="btn secondary whatsapp-btn"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+            Order WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="circle"></div>
+        <img
+          src="assets/logo-dimsum.webp"
+          srcset="assets/logo-dimsum-360.webp 360w, assets/logo-dimsum.webp 720w"
+          sizes="(max-width: 640px) 65vw, 520px"
+          alt="Logo NYONK DIMSUM"
+          width="720"
+          height="720"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section id="menu" class="menu-section">
+      <div class="section-title">
+        <p>Pilihan Paket</p>
+        <h2>Menu Dimsum</h2>
+      </div>
+
+      <div class="cards">
+
+        <article class="card">
+          <img
+            src="assets/mentai-5-640.webp"
+            srcset="assets/mentai-5-640.webp 640w, assets/mentai-5.webp 900w"
+            sizes="(max-width: 640px) 88vw, 33vw"
+            alt="Dimsum Mentai Isi 5"
+            width="900"
+            height="1200"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="card-body">
+            <h3>Dimsum Mentai Isi 5</h3>
+            <p>Cocok buat cemilan sendiri.</p>
+            <strong>Rp25.000</strong>
+            <a
+              href="https://wa.me/6289689231167?text=Halo%20Kak%2C%20saya%20mau%20pesan%20Dimsum%20Mentai%20Isi%205%20(Rp25.000).%0A%0AJumlah%20box%3A%0ANama%3A%0AAlamat%20%2F%2  area%3A%0AJadwal%20ambil%20%2F%2 kirim%3A"
+              target="_blank"
+              class="card-order-btn"
+            >
+              <i class="fa-brands fa-whatsapp"></i> Pesan Sekarang
+            </a>
+          </div>
+        </article>
+
+        <article class="card card--featured">
+          <div class="card-badge">Paling Laris</div>
+          <img
+            src="assets/mentai-8-640.webp"
+            srcset="assets/mentai-8-640.webp 640w, assets/mentai-8.webp 900w"
+            sizes="(max-width: 640px) 88vw, 33vw"
+            alt="Dimsum Mentai Isi 8"
+            width="900"
+            height="1200"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="card-body">
+            <h3>Dimsum Mentai Isi 8</h3>
+            <p>Porsi pas buat sharing kecil.</p>
+            <strong>Rp40.000</strong>
+            <a
+              href="https://wa.me/6289689231167?text=Halo%20Kak%2C%20saya%20mau%20pesan%20Dimsum%20Mentai%20Isi%208%20(Rp40.000).%0A%0AJumlah%20box%3A%0ANama%3A%0AAlamat%20%2F%2 area%3A%0AJadwal%20ambil%20%2F%2 kirim%3A"
+              target="_blank"
+              class="card-order-btn"
+            >
+              <i class="fa-brands fa-whatsapp"></i> Pesan Sekarang
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="assets/mentai-16-640.webp"
+            srcset="assets/mentai-16-640.webp 640w, assets/mentai-16.webp 1000w"
+            sizes="(max-width: 640px) 88vw, 33vw"
+            alt="Dimsum Mentai Isi 16"
+            width="1000"
+            height="750"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="card-body">
+            <h3>Dimsum Mentai Isi 16</h3>
+            <p>Paket rame-rame paling worth it.</p>
+            <strong>Rp80.000</strong>
+            <a
+              href="https://wa.me/6289689231167?text=Halo%20Kak%2C%20saya%20mau%20pesan%20Dimsum%20Mentai%20Isi%2016%20(Rp80.000).%0A%0AJumlah%20box%3A%0ANama%3A%0AAlamat%20%2F%2 area%3A%0AJadwal%20ambil%20%2F%2 kirim%3A"
+              target="_blank"
+              class="card-order-btn"
+            >
+              <i class="fa-brands fa-whatsapp"></i> Pesan Sekarang
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== CATERING ===== -->
+    <section id="catering" class="catering-section">
+      <div class="catering-inner">
+        <div class="catering-text">
+          <div class="section-label-light">Untuk Acara & Event</div>
+          <h2>Pesan untuk<br/><span>Catering?</span></h2>
+          <p>
+            Kami melayani pesanan dalam jumlah besar untuk arisan, ulang tahun, gathering kantor, dan berbagai acara lainnya. Harga spesial untuk pemesanan di atas 10 porsi.
+          </p>
+          <ul class="catering-list">
+            <li><i class="fa-solid fa-check"></i> Min. 10 porsi, harga bisa dinegosiasi</li>
+            <li><i class="fa-solid fa-check"></i> Tersedia box cantik untuk hampers</li>
+            <li><i class="fa-solid fa-check"></i> Pesan minimal H-10 sebelum acara</li>
+            <li><i class="fa-solid fa-check"></i> Area layanan: Jakarta & sekitarnya</li>
+          </ul>
+          <a
+            href="https://wa.me/6289689231167?text=Halo%20Kak%2C%20saya%20mau%20tanya%20paket%20catering%20NYONK%20DIMSUM.%0A%0AEstimasi%20porsi%3A%0ATanggal%20acara%3A%0ALokasi%20acara%3A%0AJenis%20acara%3A%0A%0ABoleh%20dibantu%20info%2  detail%2  harga%2  dan%2  sistem%2  pre-order%3F"
+            target="_blank"
+            class="btn primary catering-cta"
+          >
+            <i class="fa-brands fa-whatsapp"></i> Diskusi Catering
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="contact">
+      <div class="contact-card">
+        <span><i class="fa-solid fa-location-dot"></i> Melayani area Jakarta & sekitarnya</span>
+        <span class="divider">·</span>
+        <span><i class="fa-regular fa-clock"></i> Buka setiap hari 10.00 - 22.00</span>
+        <span class="divider">·</span>
+        <span><i class="fa-solid fa-calendar-days"></i> Pre-order tutup jam 22.00</span>
+      </div>
+
+      <h2>Order Sekarang</h2>
+
+      <p>
+        Klik kontak di bawah buat langsung order atau lihat update menu.
+      </p>
+
+      <div class="contact-buttons">
+        <a
+          href="https://wa.me/6289689231167?text=Halo%20Kak%2C%20saya%20mau%20order%20NYONK%20DIMSUM.%0A%0AMenu%20yang%20mau%20dipesan%3A%0AJumlah%3A%0ANama%3A%0AAlamat%20%2F%2 area%3A%0AJadwal%20ambil%20%2F%2 kirim%3A"
+          target="_blank"
+        >
+          <i class="fa-brands fa-whatsapp"></i>
+          WhatsApp
+        </a>
+        <a href="https://instagram.com/usernamekamu" target="_blank" class="ig">
+          <i class="fa-brands fa-instagram"></i>
+          Instagram
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 NYONK DIMSUM. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
